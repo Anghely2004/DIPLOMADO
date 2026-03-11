@@ -14,36 +14,21 @@ function alternarTema() {
 }
 botonTema.addEventListener("click", alternarTema);
  
-// ejemplo: alerta al hacer clic de un proyecto
- 
-const todasLasTarjetas = document.querySelectorAll(".proyecto-card");
- 
-todasLasTarjetas.forEach(tarjeta => {
-    tarjeta.addEventListener("click", function() {
-        const nombreProyecto = tarjeta.querySelector("h3").innerText;
-        alert("Para más informacion sobre el proyecto: " + nombreProyecto + ' contacte a la desarrolladora');
-    });
+
+// mensaje al enviar formulario de contacto
+const formularioContacto = document.querySelector(".formulario-contacto");
+
+formularioContacto.addEventListener("submit", function (event) {
+    event.preventDefault(); // evita que la página se recargue
+    alert("Gracias por tu mensaje. Me pondré en contacto contigo pronto.");
 });
- 
-///variables: let (que puede cambiar)  - const (es fijo que no cambia)
-const nombreDev= "Anghely TJ"; // fijo  no cambia
-let proyectosCompletados = 4; // puede aumentar o disminuir  o variar en el tiempo  dependiendo del scope
- 
-// tipos primitivos
-let esInstructor = true; // boolean
-let edad = 21;  //number
-let saludo = "Hola soy Anghely TJ" //string
- 
-// tipos de datos complejos
-let habilidades = ["JavaScript", "HTML", "CSS"];
-let experiencia = {
-    años: 10,
-    empresas: ["Google", "Facebook", "Amazon"]
-};
- 
-const proyectoNuevo = {
-    nombre: "Portafolio Personal",
-    descripcion: "Un sitio web para mostrar mis proyectos y habilidades.",
-    tecnologias: ["HTML", "CSS", "JavaScript"],
-    completado: false
-};
+
+
+// Abrir foto en pantalla completa al hacer clic
+const fotoPerfil = document.querySelector(".hero-foto img");
+
+fotoPerfil.addEventListener("click", function () {
+    if (fotoPerfil.requestFullscreen) {
+        fotoPerfil.requestFullscreen();}
+    else {alert("No se puede abrir la fotografia.");}
+});

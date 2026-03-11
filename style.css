@@ -21,6 +21,10 @@ header{
 }
 
 /*  rayita gris */
+.barra-gris{
+    background: #444;
+    padding: 20px 0;
+}
 .barra-gris .contenedor{
     background: #444;
     display: flex;
@@ -144,6 +148,13 @@ nav ul li a{
     text-decoration: none;
     border-radius: 20px;
 }
+
+#btn-tema{
+    background: transparent;
+    border: 2px solid #e6a9b2;
+    color: #e6a9b2;
+}
+
 .hero-foto{
     width: 40%;
     text-align: center;
