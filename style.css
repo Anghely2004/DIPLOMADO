@@ -21,11 +21,29 @@ header{
 }
 
 /*  rayita gris */
-header-2{
-    background-color: #515851;
-    color: rgb(255, 252, 252);
-    padding: 20px;
-    text-align: center;
+.barra-gris .contenedor{
+    background: #444;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.etiqueta-medio{
+    font-size: 18px;
+    font-weight: 500;
+    color:#ffffff;
+    padding: 10px 0;
+    display: inline-block;
+}
+ /* para puntitos entre las palabras */
+.etiqueta-medio::after{
+    content: "•";
+    margin-left: 15px;
+}
+
+.etiqueta-medio:last-child::after{
+    content: "";
 }
 /* selector desendiente para el nav*/
 nav ul{
@@ -45,13 +63,27 @@ nav ul li a{
 }
 /*selector de CLASE, selecciona cualquier elemento que tenga al palanra class y este con el nombre proyecto-card*/
 .proyecto-card{
-    background-color: rgb(244, 196, 249);
+    background-color:  #e6a9b2;
     border: 1px solid #ddd;
     border-radius: 5px;
     padding: 20px;
     margin: 20px;
     width: 300px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.proyectos-grid{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.proyecto-linea{
+    height: 5px;
+    width: 100px;
+    background: #ffffff;
+    margin: 10px 0;
 }
 
 .contenedor{
@@ -142,19 +174,19 @@ nav ul li a{
 .etiqueta{
     position: absolute;
     background: #f2b8c1;
-    padding: 5px 12px;
+    padding: 2px 6px;
     border-radius: 15px;
     font-size: 12px;
 }
 
 .etiqueta-izquierda{
     bottom: 40px;
-    left: 0;
+    left: 60px;
 }
 
 .etiqueta-derecha{
     top: 40px;
-    right: 0;
+    right: 80px;
 }
 
 .contacto{
@@ -190,6 +222,34 @@ nav ul li a{
     font-weight: bold;
     cursor: pointer;
 }
+
+.habilidades{
+    padding: 60px 0;
+}
+
+.habilidades h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.habilidades-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.habilidad-card{
+    border: 1px solid #0e0808;
+    padding: 20px;
+    text-align: center;
+    background:  #e6a9b2;
+}
+
+.habilidad-icono{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
 
 /*  negrito de abajo  */
 footer{
@@ -230,6 +290,9 @@ footer{
         width: 200px;
         height: 240px;
     }
+        .habilidades-grid{
+        grid-template-columns: 1fr;
+    }
 }
  
 @media screen and (min-width:601px) and (max-width:900px){
@@ -242,6 +305,13 @@ footer{
     }
     h1{
         font-size: 1.5em;
+    }
+    .etiqueta-derecha{
+    top: 40px;
+    right: 0px;
+}
+    .habilidades-grid{
+        grid-template-columns: repeat(2,1fr);
     }
 }
  
