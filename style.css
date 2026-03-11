@@ -1,0 +1,108 @@
+/*  El * es el selcctor universal, o sea todo lo que este en el htlm */
+    
+*{  margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* aca ya tenemos un selectyor de tipo que le va a afectar a todo body */
+body{
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #f5f5f5;
+}
+
+/*  ya es un tipo Estilos para el encabezado */
+header{
+    background-color: #000100;
+    color: rgb(255, 252, 252);
+    padding: 20px;
+    text-align: center;
+}
+
+/* selector desendiente para el nav*/
+nav ul{
+    list-style: none;
+}
+/* selector interno de tipo para los elementos li dentro del nav ul*/
+nav ul li{
+    display: inline-block; 
+    margin: 0 20px;
+}
+/*selector de los enlaces (a) dentro del nav */
+ 
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+/*selector de CLASE, selecciona cualquier elemento que tenga al palanra class y este con el nombre proyecto-card*/
+.proyecto-card{
+    background-color: rgb(244, 196, 249);
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contenedor{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* para el main o hero */
+.hero{
+    padding: 60px 0;
+}
+
+.hero-contenido{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-texto{
+    width: 50%;
+}
+
+.hero-texto h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-texto span{
+    color: #e6a9b2;
+}
+
+.lineas-decorativas{
+    margin: 20px 0;
+}
+
+.linea{
+    height: 6px;
+    width: 200px;
+    background: #ddd;
+    margin-bottom: 8px;
+}
+
+.linea-corta{
+    width: 120px;
+}
+.hero-botones{
+    margin-top: 20px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 18px;
+    margin-right: 10px;
+    background: #e6a9b2;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+

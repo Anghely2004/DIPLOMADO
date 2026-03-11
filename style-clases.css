@@ -1,0 +1,48 @@
+/*  El * es el selcctor universal, o sea todo lo que este en el htlm */
+    
+*{  margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* aca ya tenemos un selectyor de tipo que le va a afectar a todo body */
+body{
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #f5f5f5;
+}
+
+/*  ya es un tipo Estilos para el encabezado */
+header{
+    background-color: #000100;
+    color: rgb(255, 252, 252);
+    padding: 20px;
+    text-align: center;
+}
+
+/* selector desendiente para el nav*/
+nav ul{
+    list-style: none;
+}
+/* selector interno de tipo para los elementos li dentro del nav ul*/
+nav ul li{
+    display: inline-block; 
+    margin: 0 20px;
+}
+/*selector de los enlaces (a) dentro del nav */
+ 
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+/*selector de CLASE, selecciona cualquier elemento que tenga al palanra class y este con el nombre proyecto-card*/
+.proyecto-card{
+    background-color: rgb(244, 196, 249);
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}

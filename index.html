@@ -1,0 +1,59 @@
+<!DOCTYPE html> <!--  Nos dice que etsamsoa trabajando con htlm5 -->
+<html lang="en">  <!--  NAca da el idioma, ese es un atributo o se ese lang -->
+<head> <!--  Nos da informacion que usa el navegador pero no se ve en el docuemnto -->
+    <meta charset="UTF-8"> <!--  Nos dice que el documento esta codificado en UTF-8 -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!--  Nos dice que el documento es compatible con Internet Explorer -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--  Nos dice que el documento es responsive -->
+    <title>DIPLOMADO Portafolio Anghely Tordoya</title> <!--  Nos dice el titulo del documento -->
+    <link rel="stylesheet" href="style.css"> <!--  Nos dice que el documento tiene un archivo css externo pero en la misma carpta  -->
+</head>
+<body>
+    <header> <!--  Siempre se recomienda empezar asi -->
+        <nav> <!--  Es para crear un menu de navegacion -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li> <!--  Es para crear un enlace a otra pagina, el href es el atributo que le dice a donde va a ir -->
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="habilidades.html">Habilidades</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero"> <!--hero es como main--> 
+        <div class="contenedor hero-contenido">
+           <div class="hero-texto">
+            <div class="decoracion decoracion-superior"></div>
+                    <h1>
+                        INFORMACIÓN <br>
+                        <span>PERSONAL</span>
+                    </h1>
+            <div class ='hero-texto'>
+                <p>Soy ingeniera biomedica, con pasion por el desarrollo web y la salud</p>
+            </div>   
+                <div class="hero-botones">
+                    <a href="#" class="btn">Contactame</a>
+                </div>
+         <div class ='hero-foto'>
+            <img src="LITHER.jpeg" alt="Foto de perfil"> <!-- falta cambiar a svg -->
+        </div>
+
+        </div>
+    </section>
+    <section id="proyectos">
+     <h2> Mis proyectos</h2>
+     <div id="contenedor-proyectos">
+         <div class="proyecto-card">
+             <h3> Proyecto 1</h3>
+             <p>Descripción breve del proyecto 1.</p>
+         </div>
+     </div>
+          <div id="contenedor-proyectos">
+         <div class="proyecto-card">
+             <h3> Proyecto 2</h3>
+             <p>Descripción breve del proyecto 2.</p>
+         </div>
+     </div>
+   </section>
+   <footer>
+    <p>&copy; 2026 ATJ. Todos los derechos reservados.</p>
+   </footer>
+</body>
+</html>
